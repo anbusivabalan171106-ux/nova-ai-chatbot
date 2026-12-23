@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova AI - Your AI Assistant</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Syntax Highlighting Theme -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <h2>Nova AI</h2>
+            </div>
+
+            <button class="new-chat-btn" id="newChatBtn">
+                + New Chat
+            </button>
+
+            <div class="history-section">
+                <p class="section-title">YOUR CONVERSATIONS</p>
+                <div id="chatHistory"></div>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>✧</span>
+                <span>Powered by AI</span>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="main-content">
+
+            <!-- Top Navigation -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button id="menuBtn" class="menu-btn" aria-label="Open chat history">
+                        ☰
+                    </button>
+
+                    <div>
+                        <span class="status-dot"></span>
+                        <span>AI Assistant</span>
+                    </div>
+
+                </div>
+
+                <button id="themeBtn" class="theme-btn">
+                    ☀
+                </button>
+
+            </header>
+
+
+            <!-- Chat Area -->
+            <section class="chat-area" id="chatArea">
+
+                <!-- Welcome Screen -->
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        Your intelligent AI assistant is ready.
+                        Ask anything and let's explore together.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion">
+                            💡 Explain a concept
+                        </button>
+
+                        <button class="suggestion">
+                            💻 Help me with coding
+                        </button>
+
+                        <button class="suggestion">
+                            ✍ Write something
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Messages -->
+                <div id="messages"></div>
+
+            </section>
+
+
+            <!-- Message Input -->
+            <footer class="input-section">
+
+                <div class="input-box">
+
+                    <textarea id="messageInput" placeholder="Message Nova AI..." rows="1"></textarea>
+
+                    <button id="sendBtn" class="send-btn">
+                        ↑
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    AI can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- External Libraries: Load before script.js -->
+
+    <!-- HTML Sanitizer -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.1/dist/purify.min.js"></script>
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- Syntax Highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+    <!-- Nova AI JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

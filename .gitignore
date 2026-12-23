@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local database
+nova_ai.db
