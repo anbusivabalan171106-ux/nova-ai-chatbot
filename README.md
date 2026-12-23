@@ -128,6 +128,13 @@ The objective of Nova AI is to develop an interactive AI chatbot that provides i
 ## 👨‍💻 Developer
 
 **GitHub:** [anbusivabalan171106-ux](https://github.com/anbusivabalan171106-ux)
+## 🌐 Live Demo
+
+Try Nova AI here:
+
+**[🚀 Open Nova AI Chatbot](https://nova-ai-chatbot-icmz.onrender.com)**
+
+
 
 **Project Repository:** [Nova AI Chatbot](https://github.com/anbusivabalan171106-ux/nova-ai-chatbot)
 
